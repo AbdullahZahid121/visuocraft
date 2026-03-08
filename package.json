@@ -1,0 +1,24 @@
+{
+  "name": "ai-content-agency-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium cinematic multi-page website for an AI content agency, built as a static HTML/CSS/JS experience.",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "content",
+    "agency",
+    "landing-page",
+    "portfolio",
+    "static-site"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.19.0",
+    "node-fetch": "^3.3.2"
+  }
+}

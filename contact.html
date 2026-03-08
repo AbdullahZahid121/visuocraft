@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Contact — AI Content Studio</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Tell us about your project and we’ll respond with a tailored AI video ad proposal."
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="page-contact">
+    <div class="cursor-halo"></div>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container site-header-inner">
+          <div class="site-header-surface">
+            <a href="index.html" class="site-logo">
+              <span class="site-logo-mark" aria-hidden="true"></span>
+              <span>AI Content Studio</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary navigation">
+              <a href="index.html" class="nav-link-home">Home</a>
+              <a href="services.html" class="nav-link-services">Services</a>
+              <a href="work.html" class="nav-link-work">Our Work</a>
+              <a href="about.html" class="nav-link-about">About Us</a>
+              <a href="contact.html" class="nav-link-contact nav-link-active"
+                >Contact</a
+              >
+            </nav>
+            <div class="nav-cta">
+              <a href="contact.html" class="btn">Start a Project</a>
+            </div>
+            <button
+              class="nav-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+            >
+              <span class="nav-toggle-bar"></span>
+            </button>
+          </div>
+        </div>
+        <div class="nav-overlay" aria-hidden="true">
+          <div class="nav-overlay-content">
+            <div class="nav-overlay-links">
+              <a href="index.html">Home</a>
+              <a href="services.html">Services</a>
+              <a href="work.html">Our Work</a>
+              <a href="about.html">About Us</a>
+              <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-overlay-cta">
+              <a href="contact.html" class="btn">Start a Project</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <section class="contact-hero">
+          <div class="container">
+            <div class="section-header reveal-on-scroll">
+              <div class="section-header-main">
+                <p class="page-title">Contact</p>
+                <h1 class="page-heading">Start your next creative sprint</h1>
+              </div>
+              <div class="section-header-side">
+                Tell us about your project and we&apos;ll get back to you within 24
+                hours with a recommended scope, timelines, and next steps.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="contact-grid">
+              <div class="contact-form-card reveal-on-scroll">
+                <form data-contact-form>
+                  <div class="form-grid">
+                    <div class="form-field">
+                      <div class="form-label-row">
+                        <label for="name">Name</label>
+                        <span class="form-label-hint">Required</span>
+                      </div>
+                      <input
+                        id="name"
+                        name="Name"
+                        type="text"
+                        class="form-control"
+                        placeholder="Your Name"
+                        required
+                      />
+                    </div>
+                    <div class="form-field">
+                      <div class="form-label-row">
+                        <label for="email">Email</label>
+                        <span class="form-label-hint">Required</span>
+                      </div>
+                      <input
+                        id="email"
+                        name="Email"
+                        type="email"
+                        class="form-control"
+                        placeholder="Your Email"
+                        required
+                      />
+                    </div>
+                    <div class="form-field">
+                      <div class="form-label-row">
+                        <label for="phoneNumber">Phone Number</label>
+                        <span class="form-label-hint">Optional</span>
+                      </div>
+                      <input
+                        id="phoneNumber"
+                        name="Phone Number"
+                        type="tel"
+                        class="form-control"
+                        placeholder="Your Phone Number"
+                      />
+                    </div>
+                    <div class="form-field">
+                      <div class="form-label-row">
+                        <label for="companyName">Company Name</label>
+                        <span class="form-label-hint">Required</span>
+                      </div>
+                      <input
+                        id="companyName"
+                        name="Company Name"
+                        type="text"
+                        class="form-control"
+                        placeholder="Your Company Name"
+                        required
+                      />
+                    </div>
+                    <div class="form-field form-field-full">
+                      <div class="form-label-row">
+                        <label for="videoType">Video Type</label>
+                        <span class="form-label-hint">Select one option</span>
+                      </div>
+                      <div class="select-wrapper">
+                        <select
+                          id="videoType"
+                          name="Video Type"
+                          class="form-control"
+                          required
+                        >
+                          <option value="" disabled selected hidden>
+                            Select the type of video
+                          </option>
+                          <option value="UGC Ads">UGC Ads</option>
+                          <option value="AI Video Ads">AI Video Ads</option>
+                          <option value="AI Avatar Videos">AI Avatar Videos</option>
+                          <option value="Product Ads">Product Ads</option>
+                          <option value="Social Media Ads">Social Media Ads</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn">Submit Project Request</button>
+                  </div>
+                  <div class="form-note">
+                    Lead Status and Date Submitted will be attached automatically in
+                    your connected Airtable or CRM.
+                  </div>
+                  <div class="form-status" data-form-status></div>
+                </form>
+              </div>
+
+              <aside class="contact-aside reveal-on-scroll">
+                <strong>Tell us about your project</strong>
+                <p>
+                  Share how many assets you&apos;re looking to test, the platforms
+                  you care about most, and any live ads or inspiration you already
+                  have.
+                </p>
+                <p>
+                  We&apos;ll review your request and respond within 24 hours with:
+                </p>
+                <ul>
+                  <li>A proposed scope and estimated timeline</li>
+                  <li>Suggested formats based on your goals</li>
+                  <li>Next steps to move into production</li>
+                </ul>
+                <p>
+                  Prefer email? Reach us at
+                  <a href="mailto:visuocraft597@gmail.com"
+                    >visuocraft597@gmail.com</a
+                  >.
+                </p>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer page-footer">
+        <div class="container">
+          <div class="footer-inner">
+            <div class="footer-logo">
+              <div class="footer-logo-mark" aria-hidden="true"></div>
+              <div class="footer-logo-text">VisuoCraft</div>
+              <div class="footer-logo-caption">
+                AI-native creative agency for brands that move fast.
+              </div>
+            </div>
+            <div class="footer-nav">
+              <div class="footer-nav-column">
+                <div class="footer-nav-title">Navigate</div>
+                <a href="index.html" class="footer-nav-link">Home</a>
+                <a href="services.html" class="footer-nav-link">Services</a>
+                <a href="work.html" class="footer-nav-link">Our Work</a>
+              </div>
+              <div class="footer-nav-column">
+                <div class="footer-nav-title">Studio</div>
+                <a href="about.html" class="footer-nav-link">About</a>
+                <a href="contact.html" class="footer-nav-link">Start a Project</a>
+                <a href="mailto:visuocraft597@gmail.com" class="footer-nav-link"
+                  >visuocraft597@gmail.com</a
+                >
+              </div>
+              <div class="footer-nav-column">
+                <div class="footer-nav-title">Social</div>
+                <div class="footer-social">
+                  <a
+                    href="https://instagram.com/visuo.craft"
+                    class="footer-social-link"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="3"
+                        y="3"
+                        width="18"
+                        height="18"
+                        rx="5"
+                        stroke="currentColor"
+                        stroke-width="1.3"
+                      />
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="4"
+                        stroke="currentColor"
+                        stroke-width="1.3"
+                      />
+                      <circle cx="17" cy="7" r="0.9" fill="currentColor" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-meta">
+            <div>© <span id="year"></span> AI Content Studio. All rights reserved.</div>
+            <div class="footer-meta-links">
+              <span>Privacy</span>
+              <span>Terms</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <a
+        href="https://wa.me/923232803937"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with VisuoCraft on WhatsApp"
+      >
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path
+            d="M16 4C9.9 4 5 8.7 5 14.7C5 17.3 5.9 19.6 7.6 21.5L6 26.9L11.6 25.3C13.4 26.3 15.2 26.8 17 26.8C23.1 26.8 28 22.1 28 16.1C28 10 22.1 4 16 4Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+          />
+          <path
+            d="M19.7 18.4C19.2 18.1 18.1 17.5 17.6 17.4C17.2 17.3 17 17.2 16.7 17.6C16.4 18 16 18.5 15.8 18.8C15.6 19 15.4 19.1 15.1 19C14 18.6 12.9 17.9 12.1 17.1C11.4 16.4 10.7 15.4 10.3 14.5C10.2 14.1 10.4 13.9 10.6 13.7C10.8 13.5 11 13.2 11.1 13C11.2 12.8 11.2 12.6 11.1 12.4C11 12 10.3 10.8 10 10.3C9.8 10 9.6 10 9.3 10C9.1 10 8.9 10 8.7 10.1C8.3 10.3 7.7 10.9 7.5 11.4C7.2 12.2 7.2 13.1 7.5 14.1C7.8 15.4 8.5 16.6 9.6 17.9C11.4 20.1 13.7 21.5 16.1 22.2C17 22.4 17.8 22.5 18.6 22.3C19.4 22.1 20.5 21.5 20.9 20.7C21.2 20 21.2 19.3 21.1 19.1C21 18.9 20.4 18.7 19.7 18.4Z"
+            fill="currentColor"
+          />
+        </svg>
+      </a>
+    </div>
+    <script src="assets/js/main.js" defer></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
