@@ -2,7 +2,7 @@ const express = require("express");
 const path = require("path");
 
 
-const AIRTABLE_TOKEN = process.env.AIRTABLE_TOKEN;
+const AIRTABLE_TOKEN = "AIRTABLE_TOKEN=pata9udNmAySPpFbK.d2f1166af79e0bc48927b26b72cdd390973cb6247577ebc1c571ff6737e6d485";
 const AIRTABLE_BASE_ID = "app0sZcdXUhARBrSu";
 const AIRTABLE_TABLE_NAME = "Leads";
 
